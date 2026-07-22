@@ -1,0 +1,10 @@
+from fastapi import FastAPI
+
+app = FastAPI()
+@app.get("/")
+def greet():
+    return {"message":"Hello"}
+
+@app.post("/github/webhook")
+def home():
+    print("Webhook received")
