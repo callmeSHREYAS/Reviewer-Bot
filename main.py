@@ -22,7 +22,7 @@ async def webhookController(request: Request):
         else:
             print("Fallback attempt")
             # Fallback attempt
-            raw_body = await request.body()
+            raw_body = await request.body() 
             payload = json.loads(raw_body.decode("utf-8"))
             
         print("Webhook received:")
